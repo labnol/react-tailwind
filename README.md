@@ -20,15 +20,19 @@ In the project directory, you can run:
 
 Runs the app in the development mode.
 
-Open `http://localhost:5173` to view it in the browser. The page will reload if you make edits. You will also see any lint errors in the console.
+Open `http://localhost:5173` to view it in the browser. The page will reload if you make edits.
 
 #### `npm run build`
 
-Builds the React app for production to the `build` folder. It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the React app for production to the `dist` folder. It correctly bundles React in production mode and optimizes the build for the best performance.
 
 #### `npm run inline`
 
 This command will inline all the JavaScript and CSS files from the production build into a single minified file.
+
+#### `npm run lint` and `npm run format`
+
+Lint the code with ESLint and format it with Prettier. Both use the shared settings from [@labnol/js-config](https://github.com/labnol/js-config).
 
 ## Connect with me
 
