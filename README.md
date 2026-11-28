@@ -6,11 +6,11 @@ The latest version of the starter kit is built with React 19 and Tailwind CSS 4.
 
 ## Live Demo
 
-The [Digital Inspiration](https://digitalinspiration.com/) website is built with the Tailwind CSS, React.js and Vite. You can test the starter kit by opening the project in [StackBlitz](https://stackblitz.com/github/labnol/react-tailwind) or [CodeSandbox](https://codesandbox.io/p/sandbox/github/labnol/react-tailwind).
+The [Digital Inspiration](https://digitalinspiration.com/) website is built with the Tailwind CSS, React.js and Vite. You can test the starter kit by opening the project in [StackBlitz](https://stackblitz.com/github/labnol/react-tailwind), [CodeSandbox](https://codesandbox.io/p/sandbox/github/labnol/react-tailwind) or [GitHub Codespaces](https://codespaces.new/labnol/react-tailwind).
 
 [![Screenshot](screenshot.png)](https://stackblitz.com/github/labnol/react-tailwind)
 
-[![Open in StackBlitz](https://img.shields.io/badge/Open_In_StackBlitz-blue.svg?logo=stackblitz&style=flat-square)](https://stackblitz.com/github/labnol/react-tailwind) [![Open in CodeSandbox](https://img.shields.io/badge/Open_In_CodeSandbox-000000?logo=codesandbox&style=flat-square)](https://codesandbox.io/p/sandbox/github/labnol/react-tailwind)
+[![Open in StackBlitz](https://img.shields.io/badge/Open_In_StackBlitz-blue.svg?logo=stackblitz&style=flat-square)](https://stackblitz.com/github/labnol/react-tailwind) [![Open in CodeSandbox](https://img.shields.io/badge/Open_In_CodeSandbox-000000?logo=codesandbox&style=flat-square)](https://codesandbox.io/p/sandbox/github/labnol/react-tailwind) [![Open in GitHub Codespaces](https://img.shields.io/badge/Open_In_Codespaces-181717?logo=github&style=flat-square)](https://codespaces.new/labnol/react-tailwind)
 
 ### Available `npm` commands
 
